@@ -1,0 +1,76 @@
+first_slack_coefficient=1/2
+second_lhs_upper=9/16
+second_rhs_lower=15/16
+UNIQUE_SNARG_PARAMETER_CHECK: PASS
+header_failure_upper=447969/16777216
+HEADER_EXTRACTION_ARITHMETIC: PASS
+low_query_first_lhs=27/32
+low_query_t_exponent=-beta
+low_query_constant_before_sqrt3_B_D3_Aquarter=94371840
+coordinate_SNARG_constant_before_sqrt3_Aquarter=1509949440
+COORDINATE_COMPOSITION_ARITHMETIC: PASS
+LOW_QUERY_EXPONENT_CHECK: PASS
+necessary_sqrt_delta_denominator_per_t=11796480
+constant_round_gap_coefficient=6144
+parameter_feedback_sufficient_WI_coefficient=1/2
+PARAMETER_FEEDBACK_CHECK: PASS
+reply_budget_output_distance_upper=9/16
+reply_budget_knowledge_plus_distance_upper=111/128
+REPLY_BUDGET_BARRIER_ARITHMETIC: PASS
+inherited_gap_factorization_coefficients=[27, 108, 162, -148, 27]
+inherited_gap_constant_round_minimum=16/9
+inherited_gap_many_round_coefficient_before_ln2_factors=480
+INHERITED_PARAMETER_GAP_CHECK: PASS
+indexed_CRS_test_factor=2
+DMP_first_lhs=25/32
+DMP_MODEL_PARAMETER_CHECK: PASS
+strong_reply_budget_mu=4351/1048576
+strong_reply_budget_knowledge_plus_distance=514303/524288
+masked_majority_event_enumeration_h=1..7: PASS
+actual_inherited_gap_squared_lower=961/(1296 ln(2))>1
+actual_many_round_gap_lower>850
+MASKED_MAJORITY_OBSTRUCTION_CHECK: PASS
+direct_NI_first_lhs_upper=13/16
+direct_NI_perfect_complete_first_lhs=3/4
+direct_NI_constant_before_Aquarter=368640
+DIRECT_NI_COORDINATE_CHECK: PASS
+unambiguous_coupling_boolean_states=8: PASS
+UNAMBIGUOUS_SNARG_PARAMETER_CHECK: PASS
+reply_symbol_bijection_C=0..9: PASS
+optimal_reply_encoding_budget=q_B*(C_B+1)
+encoded_reply_distance_plus_failure_upper=2094079/2097152
+encoded_actual_constant_round_minimum>3/2
+encoded_actual_many_round_term>1900
+OPTIMAL_REPLY_ENCODING_CHECK: PASS
+indexed_joint_inversion_case_error=1/1048576
+indexed_posterior_identity_grid_cases=2314
+indexed_public_honest_recovery_mu=8193/1048576
+indexed_public_recovery_2mu_plus_delta=16385/524288<1/8
+INDEXED_STANDARD_OWF_CHECK: PASS
+entropy_rate_beta=1/16384
+entropy_rate_2mu_plus_delta_upper=65531/65536<65532/65536
+entropy_actual_constant_round_term>sqrt(5)>2
+entropy_actual_many_round_fourth_ratio=414720/390625>1
+entropy_actual_many_round_term>12000
+ENTROPY_REPLY_BUDGET_CHECK: PASS
+gap_coordinate_first_deficit=1/4>1/16
+gap_coordinate_second_coefficient=6021760*sqrt(3)
+gap_coordinate_condition=gamma>4b+12e+8u
+gap_coordinate_final_2mu_plus_WI<9/16<15/16
+GAP_SENSITIVE_COORDINATE_CHECK: PASS
+entropy_sharp_typeclass_cases=2144
+entropy_sharp_covering_codebooks=256
+entropy_sharp_average_uncovered=121/256
+ENTROPY_RATE_AND_SHARPNESS_CHECK: PASS
+adaptive_query_hybrid_toy_cases=648
+adaptive_query_required_test_gap>1/(4q)
+ADAPTIVE_CRS_QUERY_AUDIT: PASS
+root_normalization_all_read_subsets=276
+root_nonadaptive_success<=(q+1)/2^n
+ROOT_QUERY_NORMALIZATION_SEPARATION: PASS
+constant_indexed_q=1,k=1,eta=3/4,delta=2^-42,rho<=2^-90
+constant_indexed_mu_upper=9/32
+constant_indexed_first_lhs<=15/16<31/32
+constant_indexed_WI_term=45/128
+constant_indexed_second_lhs<=117/128<124/128
+CONSTANT_QUERY_INDEXED_COMPOSITION: PASS

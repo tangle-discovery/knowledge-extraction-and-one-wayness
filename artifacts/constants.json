@@ -1,0 +1,68 @@
+{
+  "Q_multiplier": 48,
+  "WI_multiplier": 80,
+  "delta_threshold_multiplier": 160,
+  "entropy_beta_divisor": 64,
+  "entropy_budget_margin": [
+    1,
+    16
+  ],
+  "epsilon_divisor": 4,
+  "gap_upper": [
+    1,
+    4
+  ],
+  "indexed_SH_completeness_tail": [
+    1,
+    256
+  ],
+  "indexed_SH_statistical_privacy": [
+    1,
+    64
+  ],
+  "indexed_adaptive_extraction_tail": [
+    1,
+    512
+  ],
+  "indexed_mode_distinguishing_tail": [
+    1,
+    524288
+  ],
+  "indexed_ordinary_owf_joint_error": [
+    1,
+    2097152
+  ],
+  "knowledge_failure_upper": [
+    1,
+    32
+  ],
+  "round_penalty": 12,
+  "gap_coordinate_Q_multiplier": 96,
+  "gap_coordinate_Q_upper": 97,
+  "gap_coordinate_epsilon_divisor": 16,
+  "gap_coordinate_alpha_divisor": 8,
+  "entropy_typeclass_check_max_n": 64,
+  "entropy_cover_check_bits": 4,
+  "entropy_cover_check_radius": 1,
+  "entropy_cover_check_codewords": 2,
+  "adaptive_query_probability_denominator": 2,
+  "adaptive_query_key_count": 2,
+  "root_normalization_max_bits": 3,
+  "constant_indexed_queries": 1,
+  "constant_indexed_Q": 96,
+  "constant_indexed_delta_exponent": 42,
+  "constant_indexed_rho_exponent": 90,
+  "constant_indexed_slack_exponent": 44,
+  "constant_indexed_eta": [
+    3,
+    4
+  ],
+  "constant_indexed_kappa_upper": [
+    1,
+    32
+  ],
+  "constant_indexed_epsilon": [
+    1,
+    32
+  ]
+}
